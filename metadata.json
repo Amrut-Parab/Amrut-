@@ -1,0 +1,6 @@
+{
+  "name": "Amrut Sanjivani Naturals",
+  "description": "Premium natural food powders, bulk ingredient sourcing, and wholesale distribution from Goa, India. Pure Ingredients. Endless Possibilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
